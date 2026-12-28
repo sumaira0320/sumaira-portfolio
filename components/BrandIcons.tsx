@@ -1,6 +1,6 @@
 import React from "react";
 import {
-  FaGithub, FaLinkedinIn, FaJava,
+  FaGithub, FaLinkedinIn, FaJava, FaEnvelope,
 } from "react-icons/fa6";
 import {
   SiReact, SiNodedotjs, SiMongodb,
@@ -38,7 +38,7 @@ export const brands: Record<string, Brand> = {
   Java: { Icon: FaJava, color: "#ED8B00", label: "Java" },
   "C++": { Icon: SiCplusplus, color: "#00599C", label: "C++" },
   CodeAlpha: { Icon: Award, color: "#0067b8", label: "CodeAlpha" },
-  Email: { Icon: Globe, color: "#0067b8", label: "Email" },
+  Email: { Icon: FaEnvelope, color: "#0067b8", label: "Email" },
 };
 
 /**

@@ -17,10 +17,10 @@ export function Footer() {
     <footer className="relative overflow-hidden bg-[#0d0d0d] text-gray-400 font-sans border-t border-[#1a1a1a]">
       <Image src="/section-bg/footer" alt="" fill className="object-cover opacity-30" sizes="100vw" />
       <div className="absolute inset-0 bg-[#0d0d0d]/80" />
-      <div className="relative max-w-[1600px] mx-auto px-4 md:px-12 xl:px-20 pt-14 pb-10 grid grid-cols-2 lg:grid-cols-5 gap-10">
+      <div className="relative max-w-[1600px] mx-auto px-4 md:px-12 xl:px-20 pt-14 pb-10 grid grid-cols-1 min-[480px]:grid-cols-2 lg:grid-cols-5 gap-10">
         <div className="col-span-2">
           <Link href="/" className="flex items-center gap-3 mb-6 w-fit">
-            <Image src="/logo" alt="Sumaira Logo" width={48} height={48} className="w-12 h-12 object-contain" />
+            <Image src="/logo" alt="Sumaira Logo" width={520} height={170} className="h-11 w-auto object-contain" />
             <span className="flex flex-col leading-none">
               <span className="text-white font-black tracking-tight text-xl uppercase">Sumaira</span>
               <span className="bg-[#0067b8] bg-clip-text text-transparent text-[9px] font-black uppercase tracking-[0.2em] mt-1">Full Stack Developer</span>
@@ -50,7 +50,7 @@ export function Footer() {
         <div className="col-span-2 space-y-4">
           <h3 className="text-white text-[10px] font-black uppercase tracking-[0.15em]">Contact</h3>
           <ul className="space-y-4 text-xs">
-            <li><a href={`mailto:${contact.email}`} className="flex gap-3 hover:text-white"><Mail size={16} className="text-[#2f9be8]" />{contact.email}</a></li>
+            <li><a href={`mailto:${contact.email}`} className="flex gap-3 hover:text-white break-all"><Mail size={16} className="text-[#2f9be8]" />{contact.email}</a></li>
             <li className="flex gap-3"><MapPin size={16} className="text-[#0067b8]" />{contact.location}</li>
           </ul>
         </div>

@@ -48,7 +48,7 @@ ${data.message}`);
 
   const input = "w-full px-4 py-3 bg-[#f7f7f7] dark:bg-[#111] border border-gray-200 dark:border-gray-700 focus:border-[#0067b8] outline-none text-sm font-medium";
   return (
-    <form onSubmit={submit} className="bg-white dark:bg-[#1a1a1a] border border-gray-200 dark:border-gray-800 p-8 md:p-12 space-y-6">
+    <form onSubmit={submit} className="bg-white dark:bg-[#1a1a1a] border border-gray-200 dark:border-gray-800 p-5 sm:p-8 md:p-12 space-y-6">
       <div>
         <div className="text-xs font-black uppercase text-[#2f9be8] tracking-widest mb-2">Get In Touch</div>
         <h2 className="text-2xl font-semibold uppercase">Send a Message</h2>
@@ -114,7 +114,7 @@ export default function ContactPage() {
       </section>
 
       <section className="py-16 px-4 md:px-12 xl:px-20 bg-[#f2f2f2] dark:bg-[#0d0d0d]">
-        <div className="max-w-[1600px] mx-auto grid grid-cols-2 lg:grid-cols-4 gap-4">
+        <div className="max-w-[1600px] mx-auto grid grid-cols-1 min-[480px]:grid-cols-2 lg:grid-cols-4 gap-4">
           {methods.map((m) => (
             <a key={m.label} href={m.href} target="_blank" rel="noopener noreferrer" className="bg-white dark:bg-[#1a1a1a] border border-gray-200 dark:border-gray-800 hover:border-[#0067b8] hover:-translate-y-0.5 transition-all p-5 sm:p-7">
               {m.brand ? (

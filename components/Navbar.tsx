@@ -3,7 +3,7 @@
 import React, { useState, useEffect } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Menu, X, Download } from "lucide-react";
+import { Menu, X, Download, Mail } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { BrandIcon } from "@/components/BrandIcons";
 import { contact } from "@/lib/portfolio";
@@ -102,11 +102,11 @@ export function Navbar() {
               alt="Sumaira"
               width={640}
               height={260}
-              className="h-9 w-auto transition-transform duration-300 group-hover:scale-[1.03] sm:h-10"
+              className="h-8 w-auto max-w-[150px] sm:max-w-none transition-transform duration-300 group-hover:scale-[1.03] sm:h-10"
             />
             <span className="flex items-center gap-1.5 pl-0.5">
               <span className="h-3 w-[3px] shrink-0 bg-[#d92323]" aria-hidden="true" />
-              <span className="text-[8.5px] font-bold uppercase tracking-[0.32em] text-[#0b2a4a] dark:text-white sm:text-[9.5px]">
+              <span className="text-[8.5px] font-bold uppercase tracking-[0.18em] sm:tracking-[0.32em] text-[#0b2a4a] dark:text-white sm:text-[9.5px]">
                 Full Stack Developer
               </span>
               <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-[#2fbf71]" aria-hidden="true" />
@@ -155,7 +155,7 @@ export function Navbar() {
               className="inline-flex items-center gap-2 whitespace-nowrap rounded-full bg-[#0067b8] py-2.5 pl-3 pr-4 text-[13px] xl:pr-5 xl:text-sm font-semibold text-white shadow-sm transition-colors hover:bg-[#005da6]"
             >
               <span className="flex h-6 w-6 items-center justify-center rounded-full bg-white">
-                <BrandIcon name="LinkedIn" size={16} />
+                <Mail size={16} className="text-[#0067b8]" />
               </span>
               Hire Me
             </a>
@@ -218,7 +218,7 @@ export function Navbar() {
               className="flex items-center justify-center gap-2 rounded-full bg-[#0067b8] py-3 text-[15px] font-semibold text-white transition-colors hover:bg-[#005da6]"
             >
               <span className="flex h-6 w-6 items-center justify-center rounded-full bg-white">
-                <BrandIcon name="LinkedIn" size={16} />
+                <Mail size={16} className="text-[#0067b8]" />
               </span>
               Email Me
             </a>

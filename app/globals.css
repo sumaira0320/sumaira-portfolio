@@ -29,3 +29,13 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+/* Mobile safety: no horizontal scroll, long words/URLs wrap */
+html, body { overflow-x: clip; max-width: 100%; }
+*, *::before, *::after { min-width: 0; }
+img, svg, video { max-width: 100%; }
+h1, h2, h3, p, a, li, span { overflow-wrap: break-word; }
+input, select, textarea { max-width: 100%; }
+@media (max-width: 640px) {
+  input, select, textarea { font-size: 16px; }
+}

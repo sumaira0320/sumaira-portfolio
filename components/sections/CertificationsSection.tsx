@@ -9,7 +9,7 @@ import { BrandIcon } from "@/components/BrandIcons";
 /** Issuer brand shown as the main logo, platform brand shown beside it. */
 function issuerBrands(cert: (typeof certificates)[number]): string[] {
   if (cert.badge === "CISCO") return ["Cisco"];
-  return ["GitHub"];
+  return ["CodeAlpha"];
 }
 
 export function CertificationsSection({ featuredOnly = false }: { featuredOnly?: boolean } = {}) {
@@ -40,7 +40,7 @@ export function CertificationsSection({ featuredOnly = false }: { featuredOnly?:
               className="bg-white dark:bg-[#1a1a1a] border border-gray-200 dark:border-gray-800 hover:border-[#0067b8] hover:shadow-[0_12px_32px_rgba(0,0,0,0.08)] hover:-translate-y-0.5 transition-all overflow-hidden flex flex-col">
               <div className="h-1.5" style={{ backgroundColor: cert.color }} />
               <div className="p-5 sm:p-6 flex flex-col flex-1">
-                <div className="flex items-start justify-between gap-3 mb-5">
+                <div className="flex flex-wrap items-start justify-between gap-3 mb-5">
                   <div className="flex items-center gap-2">
                     {issuerBrands(cert).map((name, brandIndex) => (
                       <span

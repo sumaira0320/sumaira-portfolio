@@ -2,7 +2,7 @@ import type { SectionRecord } from "@/lib/types";
 import React from "react";
 import Link from "next/link";
 import Image from "next/image";
-import { ArrowRight, Download } from "lucide-react";
+import { ArrowRight, Download, Mail } from "lucide-react";
 import { BrandIcon } from "@/components/BrandIcons";
 import { contact } from "@/lib/portfolio";
 
@@ -84,7 +84,7 @@ export function MicrosoftHero({ data }: { data?: SectionRecord }) {
                 className="inline-flex items-center justify-center gap-2 rounded-full border border-slate-300 bg-white px-4 py-2 text-xs font-semibold text-slate-800 transition-colors hover:border-[#128c4a] hover:text-[#0e753d] dark:border-white/20 dark:bg-transparent dark:text-white sm:gap-2.5 sm:py-2.5 sm:pl-3 sm:pr-6 sm:text-sm"
                 aria-label="Email Sumaira Ghazal"
               >
-                <BrandIcon name="LinkedIn" size={20} />
+                <Mail size={20} className="text-[#0067b8]" />
                 Email Me
               </a>
             </div>

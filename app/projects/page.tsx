@@ -38,8 +38,8 @@ export default function ProjectsPage() {
           {[
             { icon: FileCode, value: `${projects.length}`, label: "Featured Projects" },
             { icon: Globe, value: `${projects.filter((p) => p.live).length}`, label: "Live Deployments" },
-            { icon: Code2, value: "20", label: "Public GitHub Repos" },
-            { icon: () => <BrandIcon name="GitHub" size={28} />, value: "454", label: "Contributions / Year" },
+            { icon: Code2, value: "3.37", label: "CGPA / 4.00" },
+            { icon: () => <BrandIcon name="GitHub" size={28} />, value: "7th", label: "Semester BSIT" },
           ].map((s) => (
             <div key={s.label} className="flex items-center gap-4"><s.icon size={28} className="opacity-80" /><div><div className="text-2xl md:text-3xl font-black">{s.value}</div><div className="text-[10px] font-bold uppercase tracking-widest text-pink-100">{s.label}</div></div></div>
           ))}

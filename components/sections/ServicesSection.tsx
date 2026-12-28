@@ -1,6 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
-import { ArrowRight, Globe, Workflow, LayoutDashboard } from "lucide-react";
+import { ArrowRight, Globe, Workflow, LayoutDashboard, Mail } from "lucide-react";
 import { BrandIcon } from "@/components/BrandIcons";
 import { contact } from "@/lib/portfolio";
 
@@ -65,7 +65,7 @@ export function ServicesSection({ limit }: { limit?: number } = {}) {
                   <li key={p} className="text-sm font-semibold flex gap-2"><span style={{ color: s.color }}>✓</span>{p}</li>
                 ))}
               </ul>
-              <div className="flex items-center justify-between gap-3 pt-5 mt-auto border-t border-gray-100 dark:border-gray-800">
+              <div className="flex flex-wrap items-center justify-between gap-3 pt-5 mt-auto border-t border-gray-100 dark:border-gray-800">
                 <div className="flex items-center gap-2">
                   {s.brands.map((b) => (
                     <span key={b} title={b} className="w-10 h-10 bg-white flex items-center justify-center border border-gray-200 shadow-sm">
@@ -81,7 +81,7 @@ export function ServicesSection({ limit }: { limit?: number } = {}) {
                   className="inline-flex items-center gap-2 text-[10px] font-black uppercase tracking-widest hover:underline shrink-0"
                   style={{ color: s.color }}
                 >
-                  <BrandIcon name="LinkedIn" size={18} /> Get in Touch
+                  <Mail size={18} /> Get in Touch
                 </a>
               </div>
             </article>
