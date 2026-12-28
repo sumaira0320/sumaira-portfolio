@@ -15,12 +15,12 @@ export const projectCovers: Record<string, string> = {
 
 <rect x="70" y="109" width="1060" height="511" fill="#f4f8fc"/>
 <text x="115" y="168" font-family="Arial,Helvetica,sans-serif" font-size="34" font-weight="800" fill="#0b2a4a">Estate<tspan fill="#0067b8">Hub</tspan></text>
-<text x="700" y="162" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#52657a">Home&nbsp;&nbsp;&nbsp;Properties&nbsp;&nbsp;&nbsp;Agents&nbsp;&nbsp;&nbsp;About&nbsp;&nbsp;&nbsp;Contact</text>
+<text x="700" y="162" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#52657a">Home&#160;&#160;&#160;Properties&#160;&#160;&#160;Agents&#160;&#160;&#160;About&#160;&#160;&#160;Contact</text>
 <rect x="1005" y="132" width="95" height="40" rx="20" fill="#0067b8"/><text x="1032" y="158" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="700" fill="#fff">Login</text>
 <text x="115" y="250" font-family="Arial,Helvetica,sans-serif" font-size="52" font-weight="800" fill="#0b2a4a">Find Your Dream Property</text>
 <text x="115" y="300" font-family="Arial,Helvetica,sans-serif" font-size="52" font-weight="800" fill="#0067b8">With Ease</text>
 <rect x="115" y="330" width="760" height="58" rx="29" fill="#fff" stroke="#d7e0ea"/>
-<text x="145" y="367" font-family="Arial,Helvetica,sans-serif" font-size="21" fill="#7a8ca3">Location&nbsp;&nbsp;|&nbsp;&nbsp;Property Type&nbsp;&nbsp;|&nbsp;&nbsp;Max Budget</text>
+<text x="145" y="367" font-family="Arial,Helvetica,sans-serif" font-size="21" fill="#7a8ca3">Location&#160;&#160;|&#160;&#160;Property Type&#160;&#160;|&#160;&#160;Max Budget</text>
 <rect x="900" y="330" width="150" height="58" rx="29" fill="#0067b8"/><text x="940" y="367" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="700" fill="#fff">Search</text>
 <rect x="115" y="425" width="320" height="165" rx="16" fill="#fff" stroke="#e0e9f2"/>
 <rect x="115" y="425" width="320" height="72" rx="16" fill="#bcd9f2"/><text x="139" y="475" font-size="40">🏠</text>
@@ -52,7 +52,7 @@ export const projectCovers: Record<string, string> = {
 <text x="115" y="175" font-family="Arial,Helvetica,sans-serif" font-size="46" font-weight="800" fill="#581c87">Aura.</text>
 <rect x="330" y="135" width="470" height="48" rx="24" fill="#fff" stroke="#e3d5f5"/>
 <text x="360" y="166" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#8b7aa8">Search products…</text>
-<text x="880" y="168" font-family="Arial,Helvetica,sans-serif" font-size="22" fill="#581c87">Login&nbsp;&nbsp;🛒 Cart</text>
+<text x="880" y="168" font-family="Arial,Helvetica,sans-serif" font-size="22" fill="#581c87">Login&#160;&#160;🛒 Cart</text>
 <rect x="115" y="205" width="430" height="34" rx="17" fill="#ede9fe"/><text x="140" y="228" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="700" fill="#6d28d9">DEMO CATALOGUE · CODEALPHA PROJECT</text>
 <rect x="115" y="262" width="88" height="42" rx="21" fill="#581c87"/><text x="133" y="290" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="700" fill="#fff">Books</text><rect x="219" y="262" width="124" height="42" rx="21" fill="#581c87"/><text x="237" y="290" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="700" fill="#fff">Clothing</text><rect x="359" y="262" width="160" height="42" rx="21" fill="#581c87"/><text x="377" y="290" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="700" fill="#fff">Electronics</text><rect x="535" y="262" width="196" height="42" rx="21" fill="#581c87"/><text x="553" y="290" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="700" fill="#fff">Home &amp; Kitchen</text><rect x="747" y="262" width="100" height="42" rx="21" fill="#581c87"/><text x="765" y="290" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="700" fill="#fff">Sports</text><rect x="115" y="335" width="320" height="255" rx="16" fill="#fff" stroke="#e9e2f7"/>
 <rect x="115" y="335" width="320" height="140" rx="16" fill="#e9d5ff"/><text x="240" y="430" font-size="64">🎒</text>
