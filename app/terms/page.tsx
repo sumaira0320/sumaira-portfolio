@@ -74,7 +74,7 @@ export default function TermsPage() {
           <div className="lg:col-span-4 space-y-8">
             <div className="bg-[#0b2a4a] p-8 text-white">
                <h3 className="text-xl font-black uppercase tracking-tighter mb-4">Legal Sync</h3>
-               <p className="text-pink-100 text-sm mb-8 italic">Version 2.4.0 • Authorized Deployment</p>
+               <p className="text-blue-100 text-sm mb-8 italic">Last updated December 2026.</p>
                <div className="p-4 bg-white/10 border border-white/20 space-y-4">
                   <p className="text-[10px] font-black uppercase tracking-[0.2em]">Effective Date</p>
                   <p className="text-lg font-black tracking-tighter">MAY 01, 2026</p>

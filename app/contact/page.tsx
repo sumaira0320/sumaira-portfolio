@@ -133,12 +133,12 @@ export default function ContactPage() {
       <section className="py-16 md:py-20 px-4 md:px-12 xl:px-20">
         <div className="max-w-[1600px] mx-auto grid lg:grid-cols-12 gap-8">
           <aside className="lg:col-span-4 space-y-6">
-            <div className="bg-[#f7f7f7] dark:bg-[#1a1a1a] border border-gray-200 dark:border-gray-800 p-7">
+            <div className="bg-[#f7f7f7] dark:bg-[#1a1a1a] border border-gray-200 dark:border-gray-800 p-5 sm:p-7">
               <div className="flex items-center gap-2 mb-4"><span className="w-2.5 h-2.5 rounded-full bg-[#107c10] animate-pulse" /><span className="text-xs font-black uppercase tracking-widest text-[#107c10]">Currently Available</span></div>
               <h3 className="text-xl font-black uppercase mb-3">Open to Work</h3>
               <p className="text-sm text-gray-500 font-medium leading-relaxed">Software Engineer, Full-Stack and MERN Stack Developer internship opportunities.</p>
             </div>
-            <div className="bg-[#f7f7f7] dark:bg-[#1a1a1a] border border-gray-200 dark:border-gray-800 p-7">
+            <div className="bg-[#f7f7f7] dark:bg-[#1a1a1a] border border-gray-200 dark:border-gray-800 p-5 sm:p-7">
               <div className="text-[10px] font-black uppercase tracking-widest text-gray-400 mb-4">Social Profiles</div>
               <div className="space-y-2.5">
                 {socials.map(([label, handle, href]) => (

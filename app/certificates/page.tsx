@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, Mail } from "lucide-react";
 import { CertificationsSection } from "@/components/sections/CertificationsSection";
 import { BrandIcon } from "@/components/BrandIcons";
 import { certificates, contact } from "@/lib/portfolio";
@@ -39,7 +39,7 @@ export default function CertificatesPage() {
       </section>
 
       <section className="bg-[#0b2a4a] py-7 px-4 md:px-12 xl:px-20 text-white">
-        <div className="max-w-[1600px] mx-auto grid grid-cols-2 lg:grid-cols-4 gap-6">
+        <div className="max-w-[1600px] mx-auto grid grid-cols-2 lg:grid-cols-4 gap-x-4 gap-y-6 sm:gap-6">
           {[
             [`${certificates.length}`, "Certificates"],
             ["CodeAlpha", "Internship"],
@@ -47,8 +47,8 @@ export default function CertificatesPage() {
             ["3.37", "CGPA"],
           ].map(([value, label]) => (
             <div key={label}>
-              <div className="text-3xl md:text-4xl font-black leading-none">{value}</div>
-              <div className="text-[10px] font-bold uppercase tracking-widest text-pink-100 mt-1.5">{label}</div>
+              <div className="text-2xl sm:text-3xl md:text-4xl font-black leading-none break-words">{value}</div>
+              <div className="text-[10px] font-bold uppercase tracking-widest text-blue-100/80 mt-1.5">{label}</div>
             </div>
           ))}
         </div>
@@ -58,7 +58,7 @@ export default function CertificatesPage() {
 
       <section className="py-20 px-4 md:px-12 xl:px-20 bg-[#0b2a4a] text-center text-white">
         <h2 className="text-3xl md:text-4xl font-semibold uppercase tracking-tight mb-4">Skills Backed by Live Work</h2>
-        <p className="text-sm md:text-base text-pink-100 max-w-xl mx-auto font-medium mb-8">
+        <p className="text-sm md:text-base text-blue-100 max-w-xl mx-auto font-medium mb-8">
           Certificates are only half the proof. See the live EstateHub, Aura and ConnectHub projects.
         </p>
         <div className="flex flex-wrap justify-center gap-4">
@@ -66,7 +66,7 @@ export default function CertificatesPage() {
             View Projects <ArrowRight size={15} />
           </Link>
           <a href={contact.emailLink} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2.5 border border-white/50 font-black text-xs uppercase tracking-widest pl-2.5 pr-8 py-2.5">
-            <span className="bg-white w-7 h-7 flex items-center justify-center"><BrandIcon name="LinkedIn" size={18} /></span>
+            <span className="bg-white w-7 h-7 flex items-center justify-center text-[#0067b8]"><Mail size={17} /></span>
             Email Me
           </a>
         </div>

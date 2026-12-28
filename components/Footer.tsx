@@ -18,13 +18,10 @@ export function Footer() {
       <Image src="/section-bg/footer" alt="" fill className="object-cover opacity-30" sizes="100vw" />
       <div className="absolute inset-0 bg-[#0d0d0d]/80" />
       <div className="relative max-w-[1600px] mx-auto px-4 md:px-12 xl:px-20 pt-14 pb-10 grid grid-cols-1 min-[480px]:grid-cols-2 lg:grid-cols-5 gap-10">
-        <div className="col-span-2">
-          <Link href="/" className="flex items-center gap-3 mb-6 w-fit">
-            <Image src="/logo" alt="Sumaira Logo" width={520} height={170} className="h-11 w-auto object-contain" />
-            <span className="flex flex-col leading-none">
-              <span className="text-white font-black tracking-tight text-xl uppercase">Sumaira</span>
-              <span className="bg-[#0067b8] bg-clip-text text-transparent text-[9px] font-black uppercase tracking-[0.2em] mt-1">Full Stack Developer</span>
-            </span>
+        <div className="min-[480px]:col-span-2">
+          <Link href="/" className="mb-6 flex w-fit flex-col items-start gap-1.5" aria-label="Sumaira Ghazal — home">
+            <Image src="/logo" alt="Sumaira Logo" width={520} height={170} className="h-10 w-auto max-w-[170px] object-contain object-left" />
+            <span className="text-[9px] font-black uppercase tracking-[0.28em] text-[#7cc4ff]">Full Stack Developer</span>
           </Link>
           <p className="text-xs leading-relaxed font-medium mb-6 max-w-sm">
             BSIT final-year student and Full Stack Developer building live web products with MERN and Django. Creator of EstateHub, Aura and ConnectHub.
@@ -47,7 +44,7 @@ export function Footer() {
             <li><Link href="/contact" className="hover:text-white">Contact</Link></li>
           </ul>
         </div>
-        <div className="col-span-2 space-y-4">
+        <div className="min-[480px]:col-span-2 space-y-4">
           <h3 className="text-white text-[10px] font-black uppercase tracking-[0.15em]">Contact</h3>
           <ul className="space-y-4 text-xs">
             <li><a href={`mailto:${contact.email}`} className="flex gap-3 hover:text-white break-all"><Mail size={16} className="text-[#2f9be8]" />{contact.email}</a></li>

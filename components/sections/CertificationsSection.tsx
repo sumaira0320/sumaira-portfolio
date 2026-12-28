@@ -53,10 +53,10 @@ export function CertificationsSection({ featuredOnly = false }: { featuredOnly?:
                     ))}
                     <span className="ml-1 px-2.5 py-1.5 text-[9px] font-black uppercase tracking-widest text-white" style={{ backgroundColor: cert.color }}>{cert.badge}</span>
                   </div>
-                  <span className="text-[11px] font-bold uppercase tracking-widest text-gray-500 whitespace-nowrap pt-1">{cert.date}</span>
+                  <span className="text-[11px] font-bold uppercase tracking-wider text-gray-500 pt-1">{cert.date}</span>
                 </div>
                 <h3 className="text-base sm:text-lg font-bold leading-snug mb-1">{cert.title}</h3>
-                <div className="text-[11px] font-black uppercase tracking-widest mb-4" style={{ color: cert.color }}>{cert.issuer}</div>
+                <div className="text-[11px] font-black uppercase tracking-wider leading-relaxed break-words mb-4" style={{ color: cert.color }}>{cert.issuer}</div>
                 <div className="flex flex-wrap gap-1.5 mb-5">
                   {cert.skills?.map((s) => <span key={s} className="text-[9px] font-bold uppercase tracking-widest px-2 py-1 border border-gray-200 dark:border-gray-700 text-gray-500">{s}</span>)}
                 </div>

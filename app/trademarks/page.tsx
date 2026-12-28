@@ -89,7 +89,7 @@ export default function TrademarksPage() {
           <div className="lg:col-span-4 space-y-8">
             <div className="bg-[#0b2a4a] p-8 text-white">
                <h3 className="text-xl font-black uppercase tracking-tighter mb-4">Identity Sync</h3>
-               <p className="text-pink-100 text-sm mb-8">Trademarks are protected under global intellectual property protocols.</p>
+               <p className="text-blue-100 text-sm mb-8">Trademarks are protected under global intellectual property protocols.</p>
                <div className="flex items-center gap-3 text-xs font-black uppercase tracking-widest">
                   <Globe size={16} /> GLOBAL PROTECTION
                </div>

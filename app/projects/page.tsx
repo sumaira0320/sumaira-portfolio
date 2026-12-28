@@ -34,14 +34,14 @@ export default function ProjectsPage() {
       </section>
 
       <section className="bg-[#0b2a4a] py-8 px-4 md:px-12 xl:px-20 text-white">
-        <div className="max-w-[1600px] mx-auto grid grid-cols-2 lg:grid-cols-4 gap-6">
+        <div className="max-w-[1600px] mx-auto grid grid-cols-2 lg:grid-cols-4 gap-x-4 gap-y-6 sm:gap-6">
           {[
             { icon: FileCode, value: `${projects.length}`, label: "Featured Projects" },
             { icon: Globe, value: `${projects.filter((p) => p.live).length}`, label: "Live Deployments" },
             { icon: Code2, value: "3.37", label: "CGPA / 4.00" },
-            { icon: () => <BrandIcon name="GitHub" size={28} />, value: "7th", label: "Semester BSIT" },
+            { icon: () => (<span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-white"><BrandIcon name="GitHub" size={24} /></span>), value: "7th", label: "Semester BSIT" },
           ].map((s) => (
-            <div key={s.label} className="flex items-center gap-4"><s.icon size={28} className="opacity-80" /><div><div className="text-2xl md:text-3xl font-black">{s.value}</div><div className="text-[10px] font-bold uppercase tracking-widest text-pink-100">{s.label}</div></div></div>
+            <div key={s.label} className="flex min-w-0 items-center gap-3 sm:gap-4"><span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-white/10 text-[#7cc4ff]"><s.icon size={24} /></span><div className="min-w-0"><div className="text-xl font-black leading-none sm:text-2xl md:text-3xl">{s.value}</div><div className="mt-1 text-[9px] font-bold uppercase leading-snug tracking-wider text-blue-100/80 sm:text-[10px] sm:tracking-widest">{s.label}</div></div></div>
           ))}
         </div>
       </section>
@@ -51,7 +51,7 @@ export default function ProjectsPage() {
           <div className="flex flex-col md:flex-row md:items-center justify-between gap-5 mb-10">
             <div className="flex flex-wrap gap-2">
               {categories.map((cat) => (
-                <button key={cat} onClick={() => setFilter(cat)} className={`px-4 py-2 text-xs font-black uppercase tracking-widest border transition-colors ${filter === cat ? "bg-[#0067b8] text-white border-transparent" : "border-gray-200 dark:border-gray-700 text-gray-500 hover:border-[#0067b8]"}`}>{cat}</button>
+                <button key={cat} onClick={() => setFilter(cat)} className={`px-3.5 py-2 text-[11px] sm:text-xs font-black uppercase tracking-wider sm:tracking-widest border transition-colors ${filter === cat ? "bg-[#0067b8] text-white border-transparent" : "border-gray-200 dark:border-gray-700 text-gray-500 hover:border-[#0067b8]"}`}>{cat}</button>
               ))}
             </div>
             <div className="relative max-w-xs w-full">
@@ -90,7 +90,7 @@ export default function ProjectsPage() {
 
       <section className="py-20 px-4 md:px-12 xl:px-20 bg-[#0b2a4a] text-center text-white">
         <h2 className="text-3xl md:text-4xl font-semibold uppercase tracking-tight mb-4">Have a Project in Mind?</h2>
-        <p className="text-sm md:text-base text-pink-100 max-w-xl mx-auto font-medium mb-8">Let&apos;s build a website, mobile app or AI assistant your users will actually love.</p>
+        <p className="text-sm md:text-base text-blue-100 max-w-xl mx-auto font-medium mb-8">Let&apos;s build a website, e-commerce store or dashboard your users will actually love.</p>
         <Link href="/contact" className="inline-block bg-white text-[#0b2a4a] font-black text-xs uppercase tracking-widest px-8 py-3.5">Start a Conversation</Link>
       </section>
     </div>

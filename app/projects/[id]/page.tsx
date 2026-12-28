@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ArrowLeft, ArrowRight, CheckCircle2, ExternalLink } from "lucide-react";
+import { ArrowLeft, ArrowRight, CheckCircle2, ExternalLink, Mail } from "lucide-react";
 import { BrandIcon } from "@/components/BrandIcons";
 import { contact, projectDetails, projects } from "@/lib/portfolio";
 
@@ -72,17 +72,17 @@ export default async function ProjectDetailPage({ params }: { params: Promise<{ 
       {detail && (
         <section className="pt-10 pb-16 md:pt-14 md:pb-24 px-4 md:px-12 xl:px-20">
           <div className="max-w-[1200px] mx-auto grid lg:grid-cols-2 gap-6">
-            <article className="border border-gray-200 dark:border-gray-800 bg-[#f7f9fc] dark:bg-[#1a1a1a] p-7 md:p-10">
+            <article className="border border-gray-200 dark:border-gray-800 bg-[#f7f9fc] dark:bg-[#1a1a1a] p-5 sm:p-7 md:p-10">
               <div className="text-xs font-black uppercase tracking-widest text-[#0067b8] mb-3">The Problem</div>
               <h2 className="text-2xl md:text-3xl font-semibold tracking-tight mb-4">What Needed Solving</h2>
               <p className="text-sm md:text-base text-[#505050] dark:text-gray-300 leading-relaxed font-medium">{detail.problem}</p>
             </article>
-            <article className="border border-gray-200 dark:border-gray-800 bg-white dark:bg-[#1a1a1a] p-7 md:p-10">
+            <article className="border border-gray-200 dark:border-gray-800 bg-white dark:bg-[#1a1a1a] p-5 sm:p-7 md:p-10">
               <div className="text-xs font-black uppercase tracking-widest text-[#0078d4] mb-3">The Solution</div>
               <h2 className="text-2xl md:text-3xl font-semibold tracking-tight mb-4">What I Built</h2>
               <p className="text-sm md:text-base text-[#505050] dark:text-gray-300 leading-relaxed font-medium">{detail.solution}</p>
             </article>
-            <article className="border border-gray-200 dark:border-gray-800 bg-white dark:bg-[#1a1a1a] p-7 md:p-10">
+            <article className="border border-gray-200 dark:border-gray-800 bg-white dark:bg-[#1a1a1a] p-5 sm:p-7 md:p-10">
               <div className="text-xs font-black uppercase tracking-widest text-[#107c10] mb-3">Highlights</div>
               <h2 className="text-2xl md:text-3xl font-semibold tracking-tight mb-6">Key Features</h2>
               <ul className="space-y-4">
@@ -93,12 +93,12 @@ export default async function ProjectDetailPage({ params }: { params: Promise<{ 
                 ))}
               </ul>
             </article>
-            <article className="bg-gradient-to-br from-[#0067b8] via-[#0b2a4a] to-[#2f9be8] text-white p-7 md:p-10">
-              <div className="text-xs font-black uppercase tracking-widest text-pink-100 mb-3">Outcome</div>
+            <article className="bg-gradient-to-br from-[#0067b8] via-[#0b2a4a] to-[#2f9be8] text-white p-5 sm:p-7 md:p-10">
+              <div className="text-xs font-black uppercase tracking-widest text-blue-100 mb-3">Outcome</div>
               <h2 className="text-2xl md:text-3xl font-semibold tracking-tight mb-4">Live Result</h2>
-              <p className="text-sm md:text-base text-pink-50 leading-relaxed font-medium mb-8">{detail.outcome}</p>
+              <p className="text-sm md:text-base text-blue-50 leading-relaxed font-medium mb-8">{detail.outcome}</p>
               <a href={contact.emailLink} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2.5 bg-white text-[#0b2a4a] font-black text-xs uppercase tracking-widest pl-2.5 pr-7 py-2.5">
-                <BrandIcon name="LinkedIn" size={20} /> Build Something Like This
+                <Mail size={18} className="text-[#0067b8]" /> Build Something Like This
               </a>
             </article>
           </div>
@@ -114,7 +114,7 @@ export default async function ProjectDetailPage({ params }: { params: Promise<{ 
                 <Link href={`/projects/${item.id}`} className="block relative aspect-video overflow-hidden bg-[#f7f9fc]">
                   <Image src={item.image} alt={item.title} fill className="object-contain group-hover:scale-[1.02] transition-transform duration-500" sizes="(max-width:1024px) 100vw, 33vw" />
                 </Link>
-                <div className="p-6">
+                <div className="p-5 sm:p-6">
                   <h3 className="text-lg font-bold leading-snug mb-4">{item.title}</h3>
                   <Link href={`/projects/${item.id}`} className="inline-flex items-center gap-1.5 text-xs font-black uppercase tracking-widest text-[#00a8cc] hover:text-[#0067b8]">
                     View Details <ArrowRight size={14} />

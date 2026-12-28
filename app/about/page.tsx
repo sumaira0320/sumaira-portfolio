@@ -50,7 +50,7 @@ export default function AboutPage() {
                 <span className="bg-white w-7 h-7 flex items-center justify-center"><BrandIcon name="LinkedIn" size={18} /></span>LinkedIn
               </a>
               <a href={contact.emailLink} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2.5 border border-white/30 text-white font-black text-xs uppercase tracking-widest pl-2.5 pr-7 py-2.5 hover:border-[#0067b8]">
-                <span className="bg-white w-7 h-7 flex items-center justify-center"><BrandIcon name="LinkedIn" size={18} /></span>Email Me
+                <span className="bg-white w-7 h-7 flex items-center justify-center text-[#0067b8]"><Mail size={17} /></span>Email Me
               </a>
             </div>
           </motion.div>
@@ -58,7 +58,7 @@ export default function AboutPage() {
             <div className="relative aspect-square overflow-hidden border-4 border-white/15 shadow-2xl bg-[#111]">
               <Image src="/profile-photo" alt="Sumaira Ghazal" fill className="object-cover object-[center_30%]" sizes="(max-width:1024px) 90vw, 448px" priority />
             </div>
-            <figcaption className="bg-white text-[#242424] px-5 py-4 flex items-center justify-between gap-4 shadow-xl">
+            <figcaption className="bg-white text-[#242424] px-5 py-4 flex flex-wrap items-center justify-between gap-x-4 gap-y-2 shadow-xl">
               <span>
                 <span className="block text-sm font-black uppercase tracking-wide">Sumaira Ghazal</span>
                 <span className="block text-[10px] font-bold uppercase tracking-widest text-gray-500 mt-0.5">Full Stack Developer · Mananwala, Pakistan</span>
@@ -72,13 +72,13 @@ export default function AboutPage() {
       </section>
 
       <section className="bg-[#0b2a4a] py-6 px-4 md:px-12 xl:px-20 text-white">
-        <div className="max-w-[1600px] mx-auto grid grid-cols-2 lg:grid-cols-6 gap-4">
+        <div className="max-w-[1600px] mx-auto grid grid-cols-1 min-[480px]:grid-cols-2 lg:grid-cols-5 gap-x-5 gap-y-4">
           {facts.map((f) => (
             <div key={f.label} className="flex items-center gap-2 min-w-0">
               <f.icon size={16} className="opacity-80 shrink-0" />
               <div className="min-w-0">
                 <div className="text-[9px] font-bold uppercase tracking-widest text-blue-200">{f.label}</div>
-                {f.href ? <a href={f.href} className="text-[11px] font-black truncate block hover:underline">{f.value}</a> : <div className="text-[11px] font-black truncate">{f.value}</div>}
+                {f.href ? <a href={f.href} className="text-[11px] font-black break-all block leading-snug hover:underline">{f.value}</a> : <div className="text-[11px] font-black break-words leading-snug">{f.value}</div>}
               </div>
             </div>
           ))}
@@ -118,7 +118,7 @@ export default function AboutPage() {
               {skills.map((s) => (
                 <div key={s} className="flex items-center gap-2.5 text-[13px] font-bold border border-gray-200 dark:border-gray-800 bg-white dark:bg-[#1a1a1a] px-3 py-2.5 hover:border-[#0067b8] transition-colors">
                   <span className="w-9 h-9 bg-white border border-gray-200 shadow-sm flex items-center justify-center shrink-0"><BrandIcon name={s} size={21} /></span>
-                  <span className="leading-tight">{s}</span>
+                  <span className="min-w-0 break-words leading-tight">{s}</span>
                 </div>
               ))}
             </div>
@@ -138,7 +138,7 @@ export default function AboutPage() {
       <CertificationsSection />
       <section className="py-20 px-4 text-center bg-[#0b2a4a] text-white">
         <h2 className="text-3xl md:text-4xl font-semibold uppercase tracking-tight mb-4">Let&apos;s Work Together</h2>
-        <p className="text-sm md:text-base text-pink-100 max-w-xl mx-auto font-medium mb-8">Open to Software, Full-Stack and MERN internship opportunities.</p>
+        <p className="text-sm md:text-base text-blue-100 max-w-xl mx-auto font-medium mb-8">Open to Software, Full-Stack and MERN internship opportunities.</p>
         <Link href="/contact" className="inline-block bg-white text-[#0b2a4a] font-black text-xs uppercase tracking-widest px-8 py-3.5">Contact Me</Link>
       </section>
     </div>

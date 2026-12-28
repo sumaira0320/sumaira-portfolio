@@ -47,7 +47,7 @@ export default function BlogPage() {
               LinkedIn Newsletter
             </span>
           </div>
-          <div className="p-7 md:p-12">
+          <div className="p-5 sm:p-7 md:p-12">
             <div className="mb-3 flex items-center gap-3 text-xs font-black uppercase tracking-widest text-[#0077B5]">
               <BrandIcon name="LinkedIn" size={18} /> {featured.source}
             </div>
@@ -55,7 +55,7 @@ export default function BlogPage() {
             <p className="mb-6 text-sm font-medium leading-relaxed text-[#505050] dark:text-gray-400 md:text-base">
               {featured.description}
             </p>
-            <div className="mb-8 flex items-center gap-4 text-xs font-bold uppercase tracking-widest text-gray-500">
+            <div className="mb-8 flex flex-wrap items-center gap-x-4 gap-y-2 text-xs font-bold uppercase tracking-wider text-gray-500">
               <span>{featured.dateLabel}</span>
               <span className="inline-flex items-center gap-1.5"><Clock size={14} /> {featured.readMinutes} min read</span>
               <span>{featured.category}</span>
@@ -84,8 +84,8 @@ export default function BlogPage() {
                   {post.category}
                 </span>
               </Link>
-              <div className="flex flex-grow flex-col p-7">
-                <div className="mb-3 flex items-center gap-4 text-[11px] font-bold uppercase tracking-widest text-gray-500">
+              <div className="flex flex-grow flex-col p-5 sm:p-7">
+                <div className="mb-3 flex flex-wrap items-center gap-x-4 gap-y-1.5 text-[11px] font-bold uppercase tracking-wider text-gray-500">
                   <span>{post.dateLabel}</span>
                   <span className="inline-flex items-center gap-1.5"><Clock size={13} /> {post.readMinutes} min read</span>
                 </div>

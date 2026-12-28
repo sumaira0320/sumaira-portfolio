@@ -74,7 +74,7 @@ export default function PrivacyPage() {
           <div className="lg:col-span-4 space-y-8">
             <div className="bg-[#0b2a4a] p-8 text-white">
                <h3 className="text-xl font-black uppercase tracking-tighter mb-4">Privacy Sync</h3>
-               <p className="text-pink-100 text-sm mb-8">Last updated December 2026.</p>
+               <p className="text-blue-100 text-sm mb-8">Last updated December 2026.</p>
                <div className="space-y-4">
                   <div className="flex items-center gap-3 text-xs font-black uppercase tracking-widest">
                      <CheckCircle size={16} /> NO TRACKING

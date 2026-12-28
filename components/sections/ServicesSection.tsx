@@ -48,14 +48,14 @@ export function ServicesSection({ limit }: { limit?: number } = {}) {
         </div>
         <div className="grid sm:grid-cols-2 xl:grid-cols-3 gap-5">
           {(limit ? portfolioServices.slice(0, limit) : portfolioServices).map((s) => (
-            <article key={s.title} className="bg-white dark:bg-[#161b22] border border-gray-200 dark:border-gray-800 p-7 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all flex flex-col">
+            <article key={s.title} className="bg-white dark:bg-[#161b22] border border-gray-200 dark:border-gray-800 p-5 sm:p-7 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all flex flex-col">
               <div className="flex items-start justify-between gap-4 mb-6">
                 <div className="w-14 h-14 flex items-center justify-center shrink-0" style={{ background: s.color + "18", color: s.color }}>
                   <s.icon size={30} />
                 </div>
                 <div className="text-right">
                   <div className="text-[9px] font-black uppercase tracking-widest text-gray-400">{s.unit}</div>
-                  <div className="text-3xl font-black leading-none mt-1" style={{ color: s.color }}>{s.price}</div>
+                  <div className="text-2xl sm:text-3xl font-black leading-none mt-1 break-words" style={{ color: s.color }}>{s.price}</div>
                 </div>
               </div>
               <h3 className="text-xl font-bold mb-3">{s.title}</h3>
@@ -66,7 +66,7 @@ export function ServicesSection({ limit }: { limit?: number } = {}) {
                 ))}
               </ul>
               <div className="flex flex-wrap items-center justify-between gap-3 pt-5 mt-auto border-t border-gray-100 dark:border-gray-800">
-                <div className="flex items-center gap-2">
+                <div className="flex flex-wrap items-center gap-2">
                   {s.brands.map((b) => (
                     <span key={b} title={b} className="w-10 h-10 bg-white flex items-center justify-center border border-gray-200 shadow-sm">
                       <BrandIcon name={b} size={23} />

@@ -89,13 +89,13 @@ export function MicrosoftHero({ data }: { data?: SectionRecord }) {
               </a>
             </div>
 
-            <dl className="mt-6 grid grid-cols-3 gap-2 rounded-2xl bg-white/80 p-3 backdrop-blur-sm dark:bg-[#161b22]/80 sm:mt-9 sm:gap-4 sm:p-4">
+            <dl className="mt-6 grid grid-cols-3 gap-2 divide-x divide-slate-200 rounded-2xl bg-white/85 p-3 shadow-sm ring-1 ring-slate-900/5 backdrop-blur-sm dark:divide-white/10 dark:bg-[#161b22]/85 dark:ring-white/10 sm:mt-9 sm:gap-4 sm:p-4">
               {[
                 { value: "3", label: "Live projects" },
                 { value: "3.37", label: "CGPA" },
                 { value: "7th", label: "Semester BSIT" },
               ].map((s) => (
-                <div key={s.label} className="min-w-0">
+                <div key={s.label} className="min-w-0 px-2 first:pl-0 sm:px-3 sm:first:pl-0">
                   <dt className="sr-only">{s.label}</dt>
                   <dd className="shrink-0 text-lg font-bold leading-none text-slate-900 dark:text-white sm:text-2xl">{s.value}</dd>
                   <dd className="mt-0.5 min-w-0 break-words text-[10px] font-medium leading-snug text-slate-500 dark:text-slate-400 sm:mt-0.5 sm:text-xs">
