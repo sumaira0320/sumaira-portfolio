@@ -37,7 +37,7 @@ export default function Home() {
         <div className="relative max-w-[1600px] mx-auto px-4 md:px-12 xl:px-20">
         <div className="grid lg:grid-cols-2 border border-gray-200 dark:border-gray-800 overflow-hidden bg-white dark:bg-[#1a1a1a] shadow-[0_16px_48px_rgba(0,0,0,0.08)]">
           <div className="relative aspect-video lg:aspect-auto lg:min-h-[460px] bg-[#f7f9fc]">
-            <Image src="/project-cover/estatehub" alt="EstateHub MERN real estate platform" fill className="object-contain" sizes="(max-width:1024px) 100vw, 50vw" priority />
+            <Image src="/project-cover/estatehub?v=3" alt="EstateHub MERN real estate platform" fill className="object-contain" sizes="(max-width:1024px) 100vw, 50vw" priority />
             <span className="absolute bottom-4 right-4 px-3 py-1.5 rounded-full bg-[#0e753d] text-white text-[10px] font-black uppercase tracking-widest shadow">Live Now</span>
           </div>
           <div className="p-7 md:p-12">

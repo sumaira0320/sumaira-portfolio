@@ -22,9 +22,9 @@ export const skills = [
 ];
 
 export const projects = [
-  { id: 1, title: "EstateHub", description: "MERN real estate platform with listings and search, live at estatehub.site.", tech: ["React", "Node.js", "MongoDB"], category: "Full Stack", image: "/project-cover/estatehub", live: "https://estatehub.site", github: "https://github.com/sumaira0320/Estatehub-mern" },
-  { id: 2, title: "Aura", description: "Django e-commerce demo catalogue with cart, checkout and store manager dashboard.", tech: ["Django", "Python"], category: "Full Stack", image: "/project-cover/aura", live: "https://aura-theta-gray.vercel.app", github: "https://github.com/sumaira0320/Aura" },
-  { id: 3, title: "ConnectHub", description: "Dark-mode social web app with login and registration flows.", tech: ["Django", "Python"], category: "Full Stack", image: "/project-cover/connecthub", live: "https://connecthub-tan.vercel.app", github: "https://github.com/sumaira0320/codealpha_tasks" },
+  { id: 1, title: "EstateHub", description: "MERN real estate platform with listings and search, live at estatehub.site.", tech: ["React", "Node.js", "MongoDB"], category: "Full Stack", image: "/project-cover/estatehub?v=3", live: "https://estatehub.site", github: "https://github.com/sumaira0320/Estatehub-mern" },
+  { id: 2, title: "Aura", description: "Django e-commerce demo catalogue with cart, checkout and store manager dashboard.", tech: ["Django", "Python"], category: "Full Stack", image: "/project-cover/aura?v=3", live: "https://aura-theta-gray.vercel.app", github: "https://github.com/sumaira0320/Aura" },
+  { id: 3, title: "ConnectHub", description: "Dark-mode social web app with login and registration flows.", tech: ["Django", "Python"], category: "Full Stack", image: "/project-cover/connecthub?v=3", live: "https://connecthub-tan.vercel.app", github: "https://github.com/sumaira0320/codealpha_tasks" },
 ];
 
 export const services = [

@@ -17,7 +17,7 @@ export const projects = [
       "Full-stack MERN real estate platform with property listings and quick search by location, type and budget. Live on its own domain at estatehub.site.",
     tech: ["React", "Node.js", "Express", "MongoDB", "JavaScript"],
     category: "Full Stack",
-    image: "/project-cover/estatehub",
+    image: "/project-cover/estatehub?v=3",
     live: "https://estatehub.site",
     github: "https://github.com/sumaira0320/Estatehub-mern",
     featured: true,
@@ -29,7 +29,7 @@ export const projects = [
       "CodeAlpha internship project: multi-category demo catalogue with search, sorting, cart, checkout, wishlist, reviews and a Store Manager Dashboard.",
     tech: ["Django", "Python", "JavaScript", "CSS3"],
     category: "Full Stack",
-    image: "/project-cover/aura",
+    image: "/project-cover/aura?v=3",
     live: "https://aura-theta-gray.vercel.app",
     github: "https://github.com/sumaira0320/Aura",
     featured: true,
@@ -41,7 +41,7 @@ export const projects = [
       "CodeAlpha internship project: dark-mode social web application with login and registration flows, deployed live on Vercel.",
     tech: ["Django", "Python", "Vercel"],
     category: "Full Stack",
-    image: "/project-cover/connecthub",
+    image: "/project-cover/connecthub?v=3",
     live: "https://connecthub-tan.vercel.app",
     github: "https://github.com/sumaira0320/codealpha_tasks",
     featured: true,
@@ -53,7 +53,7 @@ export const projects = [
       "This multi-page portfolio website presenting my live projects, services, certificates and blog, deployed on Vercel from GitHub.",
     tech: ["React", "JavaScript", "CSS3", "Vercel"],
     category: "Frontend",
-    image: "/project-cover/portfolio",
+    image: "/project-cover/portfolio?v=3",
     live: "https://sumaira-portfolio-beta.vercel.app",
     github: "https://github.com/sumaira0320/sumaira-portfolio",
     featured: true,
@@ -193,7 +193,7 @@ export const blogPosts: BlogPost[] = [
     dateLabel: "28 Dec 2026",
     category: "MERN / Deployment",
     readMinutes: 4,
-    cover: "/project-cover/estatehub",
+    cover: "/project-cover/estatehub?v=3",
     body: [
       {
         heading: "A project is not finished until it is live",
@@ -224,7 +224,7 @@ export const blogPosts: BlogPost[] = [
     dateLabel: "28 Dec 2026",
     category: "Internship / Django",
     readMinutes: 4,
-    cover: "/project-cover/aura",
+    cover: "/project-cover/aura?v=3",
     body: [
       {
         heading: "Two projects, two kinds of learning",
