@@ -9,7 +9,7 @@ import { projects } from "@/lib/portfolio";
 
 /**
  * Featured Projects slider — navy/blue gradient panel with red accent,
- * scroll-snap swipe on mobile, arrows + dots + progress on all sizes.
+ * scroll-snap swipe on mobile, labeled option pills + glass arrows on all sizes.
  */
 export function ProjectsSlider() {
   const featured = projects.filter((p) => p.featured);
@@ -85,25 +85,27 @@ export function ProjectsSlider() {
               Featured <span className="text-[#7cc4ff]">Projects</span>
             </h2>
           </div>
-          <div className="flex items-center gap-2">
-            <span className="mr-1 text-xs font-black tabular-nums tracking-widest text-white/70">
-              {String(active + 1).padStart(2, "0")} / {String(featured.length).padStart(2, "0")}
+          <div className="flex items-center gap-2.5">
+            <span className="inline-flex h-9 items-center rounded-full border border-white/25 bg-white/10 px-3 text-[11px] font-black tabular-nums tracking-[0.18em] text-white shadow-[inset_0_1px_0_rgba(255,255,255,0.25)] backdrop-blur-md">
+              {String(active + 1).padStart(2, "0")}
+              <span className="mx-1 text-white/50">/</span>
+              <span className="text-white/70">{String(featured.length).padStart(2, "0")}</span>
             </span>
             <button
               type="button"
               onClick={() => step(-1)}
               aria-label="Previous project"
-              className="flex h-11 w-11 items-center justify-center rounded-full border border-white/30 bg-white/10 text-white backdrop-blur transition hover:border-white hover:bg-white hover:text-[#0b2a4a] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
+              className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full border border-white/35 bg-white/10 text-white shadow-[0_10px_24px_rgba(0,0,0,0.28),inset_0_1px_0_rgba(255,255,255,0.35)] backdrop-blur-md transition-all duration-200 hover:border-white/70 hover:bg-white/20 active:scale-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
             >
-              <ArrowLeft size={18} />
+              <ArrowLeft size={19} strokeWidth={2.4} />
             </button>
             <button
               type="button"
               onClick={() => step(1)}
               aria-label="Next project"
-              className="flex h-11 w-11 items-center justify-center rounded-full bg-[#d90429] text-white shadow-[0_8px_20px_rgba(217,4,41,0.45)] transition hover:bg-[#b80322] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
+              className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full border border-white/35 bg-white/10 text-white shadow-[0_10px_24px_rgba(0,0,0,0.28),inset_0_1px_0_rgba(255,255,255,0.35)] backdrop-blur-md transition-all duration-200 hover:border-white/70 hover:bg-white/20 active:scale-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
             >
-              <ArrowRight size={18} />
+              <ArrowRight size={19} strokeWidth={2.4} />
             </button>
           </div>
         </div>
@@ -174,31 +176,45 @@ export function ProjectsSlider() {
           ))}
         </div>
 
-        {/* dots + progress */}
-        <div className="mt-5 flex items-center gap-4">
-          <div className="flex items-center gap-2">
-            {featured.map((p, i) => (
+        {/* labeled option pills */}
+        <div
+          role="tablist"
+          aria-label="Choose project"
+          className="no-scrollbar -mx-4 mt-6 flex gap-2 overflow-x-auto px-4 pb-1 sm:mx-0 sm:flex-wrap sm:px-0"
+        >
+          {featured.map((p, i) => {
+            const label = p.title.includes("Portfolio")
+              ? "Portfolio"
+              : p.title.split(" — ")[0];
+            const isActive = i === active;
+            return (
               <button
                 key={p.id}
                 type="button"
+                role="tab"
                 onClick={() => {
                   setActive(i);
                   scrollToIndex(i);
                 }}
                 aria-label={`Go to ${p.title}`}
-                aria-current={i === active}
-                className={`h-2.5 rounded-full transition-all duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white ${
-                  i === active ? "w-8 bg-[#d90429]" : "w-2.5 bg-white/40 hover:bg-white/70"
+                aria-selected={isActive}
+                aria-current={isActive}
+                className={`inline-flex min-h-[44px] shrink-0 items-center gap-2 rounded-full px-4 py-2.5 text-[13px] font-bold tracking-wide transition-all duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-[#0d3a63] active:scale-95 sm:px-5 ${
+                  isActive
+                    ? "border border-white bg-white text-[#0b2a4a] shadow-[0_10px_26px_rgba(0,0,0,0.32)]"
+                    : "border border-white/35 bg-white/10 text-white/85 shadow-[inset_0_1px_0_rgba(255,255,255,0.22)] backdrop-blur-md hover:border-white/65 hover:bg-white/20 hover:text-white"
                 }`}
-              />
-            ))}
-          </div>
-          <div className="h-1 flex-1 overflow-hidden rounded-full bg-white/20" aria-hidden="true">
-            <div
-              className="h-full rounded-full bg-gradient-to-r from-[#2f9be8] to-[#2fbf71] transition-all duration-500"
-              style={{ width: `${((active + 1) / featured.length) * 100}%` }}
-            />
-          </div>
+              >
+                <span
+                  aria-hidden="true"
+                  className={`h-2 w-2 shrink-0 rounded-full transition-colors duration-300 ${
+                    isActive ? "bg-[#d90429]" : "bg-white/45"
+                  }`}
+                />
+                {label}
+              </button>
+            );
+          })}
         </div>
       </div>
     </section>
